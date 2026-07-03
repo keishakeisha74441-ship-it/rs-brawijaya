@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Rumah Sakit Brawijaya</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success shadow-sm sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">
+            🏥 RS Brawijaya
+        </a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Beranda</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="profil.html">Profil</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="dokter.html">Dokter</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">
+                        Layanan
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="layanan.html">Dashboard</a></li>
+                        <li><a class="dropdown-item" href="pendaftaran.html">Pendaftaran</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<!-- JAM & TANGGAL -->
+<div class="bg-light py-2">
+    <div class="container text-end">
+        <span class="fw-semibold">Jam :</span>
+        <span id="jam"></span>
+    </div>
+</div>
+
+<div class="bg-light pb-2">
+    <div class="container text-end">
+        <span id="tanggal"></span>
+    </div>
+</div>
+
+<!-- CAROUSEL -->
+<div id="slider" class="carousel slide" data-bs-ride="carousel">
+
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="banner1.WEBP" class="d-block w-100" height="500" alt="Banner 1">
+            <div class="carousel-caption">
+                <h2>Rumah Sakit Brawijaya</h2>
+                <p>Melayani dengan Profesional dan Sepenuh Hati.</p>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="banner2.WEBP" class="d-block w-100" height="500" alt="Banner 2">
+            <div class="carousel-caption">
+                <h2>Pelayanan Modern</h2>
+                <p>Fasilitas lengkap dengan tenaga medis terbaik.</p>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="banner3.WEBP" class="d-block w-100" height="500" alt="Banner 3">
+            <div class="carousel-caption">
+                <h2>Kesehatan Prioritas Kami</h2>
+                <p>Memberikan pelayanan cepat, aman, dan nyaman.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#slider" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#slider" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+</div>
+
+<!-- SAMBUTAN -->
+<section class="container my-5">
+
+    <div class="row">
+
+        <div class="col-md-7">
+
+            <h2 class="text-success fw-bold">
+                Selamat Datang di Rumah Sakit Brawijaya
+            </h2>
+
+            <p class="text-justify">
+                Rumah Sakit Brawijaya hadir sebagai rumah sakit yang mengutamakan kualitas pelayanan kesehatan dengan dukungan tenaga medis profesional, fasilitas modern, dan teknologi terkini.
+            </p>
+
+            <a href="profil.html" class="btn btn-success">
+                Lihat Profil
+            </a>
+
+        </div>
+
+        <div class="col-md-5 text-center">
+            <img src="logo.JPG" width="250" alt="Logo RS">
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LAYANAN -->
+<section class="container mb-5">
+
+    <h2 class="text-center text-success mb-4">Layanan Unggulan</h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card shadow">
+                <div class="card-body text-center">
+                    <h1>🚑</h1>
+                    <h4>IGD 24 Jam</h4>
+                    <p>Pelayanan gawat darurat selama 24 jam.</p>
+                    <span class="badge bg-success">Siaga</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow">
+                <div class="card-body text-center">
+                    <h1>🩺</h1>
+                    <h4>Rawat Jalan</h4>
+                    <p>Berbagai poli spesialis tersedia setiap hari.</p>
+                    <span class="badge bg-primary">Lengkap</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow">
+                <div class="card-body text-center">
+                    <h1>💊</h1>
+                    <h4>Farmasi</h4>
+                    <p>Obat lengkap dengan pelayanan cepat.</p>
+                    <span class="badge bg-warning text-dark">24 Jam</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- STATISTIK -->
+<section class="bg-success text-white p-5">
+
+    <div class="container text-center">
+
+        <div class="row">
+
+            <div class="col-md-3">
+                <h1>18</h1>
+                <p>Dokter</p>
+            </div>
+
+            <div class="col-md-3">
+                <h1>65</h1>
+                <p>Pasien Hari Ini</p>
+            </div>
+
+            <div class="col-md-3">
+                <h1>120</h1>
+                <p>Ruang Rawat</p>
+            </div>
+
+            <div class="col-md-3">
+                <h1>4</h1>
+                <p>Ambulans</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-3">
+
+    © 2026 Rumah Sakit Brawijaya
+
+    <!-- BACK TO TOP -->
+    <button id="btnAtas"
+        class="btn btn-success rounded-circle"
+        style="position:fixed; right:20px; bottom:20px; display:none;">
+        ↑
+    </button>
+
+</footer>
+
+<!-- SCRIPT -->
+<script>
+function updateTime() {
+    let now = new Date();
+
+    document.getElementById("jam").innerHTML =
+        now.toLocaleTimeString("id-ID");
+
+    document.getElementById("tanggal").innerHTML =
+        now.toLocaleDateString("id-ID");
+}
+
+setInterval(updateTime, 1000);
+updateTime();
+
+// BACK TO TOP
+let btn = document.getElementById("btnAtas");
+
+window.onscroll = function () {
+    if (document.documentElement.scrollTop > 100) {
+        btn.style.display = "block";
+    } else {
+        btn.style.display = "none";
+    }
+};
+
+btn.onclick = function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+};
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

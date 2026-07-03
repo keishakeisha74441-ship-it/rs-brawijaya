@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Data Dokter | RS Brawijaya</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="index.html">
+🏥 RS Brawijaya
+</a>
+
+<button class="navbar-toggler"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="index.html">Beranda</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="profil.html">Profil</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="dokter.html">Dokter</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="layanan.html">Layanan</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="pendaftaran.html">Pendaftaran</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- Judul -->
+
+<div class="container mt-5">
+
+<h2 class="text-success text-center">
+
+Data Dokter & Jadwal Praktik
+
+</h2>
+
+<p class="text-center text-muted">
+
+Informasi dokter yang bertugas di Rumah Sakit Brawijaya.
+
+</p>
+
+</div>
+
+<!-- Tabel -->
+
+<div class="container mt-4">
+
+<div class="table-responsive">
+
+<table class="table table-bordered table-hover align-middle">
+
+<thead class="table-success">
+
+<tr>
+
+<th>No</th>
+<th>Nama Dokter</th>
+<th>Spesialis</th>
+<th>Jadwal Praktik</th>
+<th>Ruangan</th>
+<th>Aksi</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>1</td>
+
+<td>dr. Andika Pratama, Sp.PD</td>
+
+<td>Penyakit Dalam</td>
+
+<td>Senin - Jumat</td>
+
+<td>Poli A</td>
+
+<td>
+
+<button
+class="btn btn-success btn-sm"
+
+data-bs-toggle="modal"
+
+data-bs-target="#dokter1"
+
+data-bs-toggle="tooltip"
+
+title="Klik untuk melihat detail">
+
+Detail
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+
+<td>dr. Salsabila Putri, Sp.A</td>
+
+<td>Anak</td>
+
+<td>Senin - Sabtu</td>
+
+<td>Poli B</td>
+
+<td>
+
+<button
+
+class="btn btn-primary btn-sm"
+
+data-bs-toggle="modal"
+
+data-bs-target="#dokter2">
+
+Detail
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>3</td>
+
+<td>dr. Reza Mahendra, Sp.OG</td>
+
+<td>Kandungan</td>
+
+<td>Selasa - Jumat</td>
+
+<td>Poli C</td>
+
+<td>
+
+<button
+
+class="btn btn-warning btn-sm"
+
+data-bs-toggle="modal"
+
+data-bs-target="#dokter3">
+
+Detail
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>4</td>
+
+<td>dr. Nadia Putri, Sp.JP</td>
+
+<td>Jantung</td>
+
+<td>Senin - Kamis</td>
+
+<td>Poli D</td>
+
+<td>
+
+<button
+
+class="btn btn-danger btn-sm"
+
+data-bs-toggle="modal"
+
+data-bs-target="#dokter4">
+
+Detail
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>5</td>
+
+<td>dr. Yoga Saputra, Sp.B</td>
+
+<td>Bedah Umum</td>
+
+<td>Rabu - Sabtu</td>
+
+<td>Poli E</td>
+
+<td>
+
+<button
+
+class="btn btn-secondary btn-sm"
+
+data-bs-toggle="modal"
+
+data-bs-target="#dokter5">
+
+Detail
+
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<!-- Pagination -->
+
+<nav>
+
+<ul class="pagination justify-content-center">
+
+<li class="page-item disabled">
+
+<a class="page-link">Previous</a>
+
+</li>
+
+<li class="page-item active">
+
+<a class="page-link">1</a>
+
+</li>
+
+<li class="page-item">
+
+<a class="page-link">2</a>
+
+</li>
+
+<li class="page-item">
+
+<a class="page-link">Next</a>
+
+</li>
+
+</ul>
+
+</nav>
+
+</div>
+
+<!-- Modal Dokter 1 -->
+
+<div class="modal fade" id="dokter1">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<div class="modal-header bg-success text-white">
+
+<h5>Profil Dokter</h5>
+
+<button class="btn-close"
+data-bs-dismiss="modal">
+
+</button>
+
+</div>
+
+<div class="modal-body">
+
+<b>Nama</b><br>
+
+dr. Andika Pratama, Sp.PD
+
+<hr>
+
+<b>Spesialis</b><br>
+
+Penyakit Dalam
+
+<hr>
+
+<b>Pengalaman</b><br>
+
+12 Tahun
+
+<hr>
+
+<b>Jam Praktik</b><br>
+
+08.00 - 14.00 WIB
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Modal Dokter 2 -->
+
+<div class="modal fade" id="dokter2">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<div class="modal-header bg-primary text-white">
+
+<h5>Profil Dokter</h5>
+
+<button class="btn-close"
+data-bs-dismiss="modal"></button>
+
+</div>
+
+<div class="modal-body">
+
+<b>Nama :</b> dr. Salsabila Putri, Sp.A
+
+<hr>
+
+<b>Pengalaman :</b> 10 Tahun
+
+<hr>
+
+<b>Jam Praktik :</b> 09.00 - 15.00 WIB
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Modal Dokter 3 -->
+
+<div class="modal fade" id="dokter3">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<div class="modal-header bg-warning">
+
+<h5>Profil Dokter</h5>
+
+<button class="btn-close"
+data-bs-dismiss="modal"></button>
+
+</div>
+
+<div class="modal-body">
+
+dr. Reza Mahendra, Sp.OG
+
+<br><br>
+
+Praktik :
+
+08.00 - 13.00 WIB
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Modal Dokter 4 -->
+
+<div class="modal fade" id="dokter4">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<div class="modal-header bg-danger text-white">
+
+<h5>Profil Dokter</h5>
+
+<button class="btn-close"
+data-bs-dismiss="modal"></button>
+
+</div>
+
+<div class="modal-body">
+
+dr. Nadia Putri, Sp.JP
+
+<br><br>
+
+Praktik :
+
+09.00 - 14.00 WIB
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Modal Dokter 5 -->
+
+<div class="modal fade" id="dokter5">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<div class="modal-header bg-secondary text-white">
+
+<h5>Profil Dokter</h5>
+
+<button class="btn-close"
+data-bs-dismiss="modal"></button>
+
+</div>
+
+<div class="modal-body">
+
+dr. Yoga Saputra, Sp.B
+
+<br><br>
+
+Praktik :
+
+10.00 - 15.00 WIB
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+
+© 2026 Rumah Sakit Brawijaya
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+tooltipTriggerList.forEach(function (item) {
+new bootstrap.Tooltip(item);
+});
+</script>
+
+</body>
+</html>
